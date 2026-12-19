@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>黄浩然 · 写实游戏特效作品集</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="site.css">
+<link rel="preload" href="assets/hammer-wide.webp" as="image">
+<script defer src="portfolio.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="hh" viewBox="0 0 54 36"><path fill="currentColor" stroke="none" d="M10 2h9l-4 12h10l4-12h9L27 34h-9l4-12H12L8 34H0zM44 2h8L41 34h-8z" fill-rule="evenodd"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.63c0-1.72 1.43-2.5 2.93-1.62l12.25 7.4c1.44.84 1.44 2.34 0 3.18l-12.25 7.4C6.43 21.9 5 21.05 5 19.37z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+<symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zm13 0 6 6m0-6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+<symbol id="reduce" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m5 5 10 7L5 19zM19 5v14"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m19 5-10 7 10 7zM5 5v14"/></symbol>
+</svg>
+<header class="header wrap">
+ <a class="identity" href="#home" aria-label="黄浩然，回到首页"><svg class="mark"><use href="#hh"/></svg>黄浩然</a>
+ <nav aria-label="主导航"><a href="#works">特效作品</a><a href="#framilo">Framilo</a><a href="#about">关于我</a></nav>
+</header>
+<main>
+<section id="home" class="hero" aria-label="游戏特效合辑">
+ <div class="backplate" aria-hidden="true">
+  <img class="wall hammer chosen" data-cover="hammer" src="assets/hammer-wide.webp" fetchpriority="high" alt="">
+  <img class="wall arrow" data-cover="arrow" src="assets/arrow-wide.webp" alt="">
+  <img class="wall storm" data-cover="storm" src="assets/storm-wide.webp" alt="">
+ </div>
+ <div class="wrap headstage">
+  <div class="lede">
+   <p class="edition"><span></span>Unreal Engine 5 <i></i> 2026</p>
+   <h1>写实游戏特效</h1>
+   <p class="subline">黄浩然的个人作品集</p>
+   <button class="showreel" data-watch="reel"><svg><use href="#play"/></svg>播放合辑<span>00:33</span></button>
+  </div>
+  <div class="switch" role="group" aria-label="切换封面">
+   <span class="covername" aria-live="polite">焰弧重击</span>
+   <button id="prev" class="round" aria-label="上一张封面"><svg><use href="#left"/></svg></button>
+   <button id="nextCover" class="round" aria-label="下一张封面"><svg><use href="#right"/></svg></button>
+  </div>
+ </div>
+</section>
+<section id="works" class="wrap gallery" aria-labelledby="workTitle">
+ <div class="secTitle"><h2 id="workTitle">特效作品</h2><span class="sourceinfo">2560 × 1440 <i></i> 60 fps</span></div>
+ <div class="pieces">
+  <button class="piece" data-watch="hammer" aria-label="播放焰弧重击，查看作品解析">
+   <span class="poster"><img src="assets/hammer.webp" alt="重锤的火弧和地面爆发在落点相交"><span class="watchIcon"><svg><use href="#play"/></svg></span><span class="runtime">00:11</span></span>
+   <span class="workName"><b>焰弧重击</b><svg><use href="#out"/></svg></span><span class="workInfo">近战连击与地面爆发</span>
+  </button>
+  <button class="piece" data-watch="arrow" aria-label="播放凝光连射，查看作品解析">
+   <span class="poster"><img src="assets/arrow.webp" alt="蓝白色光束飞离角色身前的光环"><span class="watchIcon"><svg><use href="#play"/></svg></span><span class="runtime">00:13</span></span>
+   <span class="workName"><b>凝光连射</b><svg><use href="#out"/></svg></span><span class="workInfo">远程连射与蓄力释放</span>
+  </button>
+  <button class="piece" data-watch="storm" aria-label="播放雷霆降临，查看作品解析">
+   <span class="poster"><img src="assets/storm.webp" alt="电弧沿蓝紫色冲击环向外扩散"><span class="watchIcon"><svg><use href="#play"/></svg></span><span class="runtime">00:07</span></span>
+   <span class="workName"><b>雷霆降临</b><svg><use href="#out"/></svg></span><span class="workInfo">落雷与场景受光</span>
+  </button>
+ </div>
+</section>
+<section class="wrap" id="framilo" aria-labelledby="framiloTitle">
+ <div class="feature">
+  <div class="featureCopy"><p class="minor">个人产品</p><h2 id="framiloTitle">Framilo</h2>
+   <h3>视频参考与标注播放器</h3>
+   <p>为了看清特效在哪一帧发生变化，我用 Codex 做了一个播放器。慢放、圈画，下次打开还能回到那一帧。</p>
+   <a class="plain" href="https://kekedouou.github.io/Framilo/" target="_blank" rel="noopener noreferrer" aria-label="访问 Framilo 官网（新标签页）">访问 Framilo 官网<svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+  <a class="productImg" href="https://kekedouou.github.io/Framilo/" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 Framilo 官网"><img loading="lazy" alt="Framilo 播放器中的画面圈注与标注缩略图" src="assets/framilo-cover.webp"></a>
+ </div>
+</section>
+<section id="about" class="wrap" aria-labelledby="aboutTitle">
+ <div class="bio">
+  <div class="bioIdentity">
+   <h2 id="aboutTitle">关于我</h2>
+   <h3>黄浩然 <span>UE 游戏特效方向</span></h3>
+   <p>安徽理工大学 · 工业设计<br><span>2027 届本科生</span></p>
+  </div>
+  <div class="bioStory">
+   <p>我主修工业设计，专业成绩排名第二，曾获安徽省第十二届工业设计大赛二等奖。大一时，我开始学习 3D 建模与渲染。大三起，我系统学习虚幻引擎，创作也从静态渲染延伸到实时特效。</p>
+   <p>我习惯通过实际项目学习新技术。在完成三件原创 UE5 特效作品的过程中，我掌握了 Niagara 粒子系统、材质编辑器和蓝图的使用，也学会了制作特效贴图。</p>
+   <p>为方便逐帧分析和标注特效参考视频，我借助 Codex 独立设计并开发了视频分析播放器 Framilo，现已公开发布。我也在探索如何将 AI Agent 融入游戏特效制作流程，用设计与技术解决创作中的实际问题。</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="wrap"><span>© 2026 黄浩然</span><a href="#home">返回顶部 <svg><use href="#arrow"/></svg></a></footer>
+<dialog id="screen" aria-labelledby="screenTitle" class="screen">
+ <div class="screenBar"><span id="screenTitle">特效合辑</span><button class="round" data-close aria-label="关闭播放器" autofocus><svg><use href="#close"/></svg></button></div>
+ <div class="videobox">
+  <video preload="none" playsinline disablepictureinpicture aria-label="黄浩然的游戏特效作品"></video>
+  <button class="glassPlay" aria-label="继续播放" hidden><svg><use href="#play"/></svg></button>
+  <div class="fallback" role="status" hidden>当前浏览器无法播放视频。<a href="assets/reel.mp4" target="_blank" rel="noopener">直接打开 MP4</a></div>
+  <div class="controls">
+   <input aria-label="播放进度" type="range" min="0" max="1974" step="1" value="0" id="scrub">
+   <div class="toolbar">
+    <button id="toggle" aria-label="播放"><svg><use href="#play"/></svg></button>
+    <button id="mute" aria-label="静音"><svg><use href="#sound"/></svg></button>
+    <output id="timestamp">00:00 / 00:33</output>
+    <div class="space"></div>
+    <button id="frameBack" aria-label="上一帧"><svg><use href="#back"/></svg></button>
+    <button id="frameNext" aria-label="下一帧"><svg><use href="#next"/></svg></button>
+    <select aria-label="播放速度" id="rate"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    <button id="full" aria-label="全屏"><svg><use href="#expand"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <section id="notes" aria-label="作品解析"></section>
+</dialog>
+</body>
+</html>
